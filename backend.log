@@ -1,0 +1,112 @@
+nohup: ignoring input
+
+> backend@1.0.0 start
+> node server.js
+
+[dotenv@17.2.3] injecting env (6) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+✅ MongoDB connected successfully
+ℹ️ Admin already exists
+ℹ️ Academic years already exist
+🚀 Server running on port 5000
+checkRole debug: {
+  userRole: 'teacher',
+  allowedRoles: [ 'teacher' ],
+  match: true,
+  userId: new ObjectId('6989ada6d9c147ed07e210de')
+}
+checkRole debug: {
+  userRole: 'teacher',
+  allowedRoles: [ 'teacher' ],
+  match: true,
+  userId: new ObjectId('6989ada6d9c147ed07e210de')
+}
+checkRole debug: {
+  userRole: 'teacher',
+  allowedRoles: [ 'teacher' ],
+  match: true,
+  userId: new ObjectId('6989ada6d9c147ed07e210de')
+}
+checkRole debug: {
+  userRole: 'teacher',
+  allowedRoles: [ 'teacher' ],
+  match: true,
+  userId: new ObjectId('6989ada6d9c147ed07e210de')
+}
+checkRole debug: {
+  userRole: 'teacher',
+  allowedRoles: [ 'teacher' ],
+  match: true,
+  userId: new ObjectId('6989ada6d9c147ed07e210de')
+}
+checkRole debug: {
+  userRole: 'teacher',
+  allowedRoles: [ 'teacher' ],
+  match: true,
+  userId: new ObjectId('6989ada6d9c147ed07e210de')
+}
+Received attendance payload: {
+  student: '6989ad1dd9c147ed07e210d7',
+  attendanceType: 'Half-yearly',
+  timing: '09:00AM-10.00AM'
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}
+checkRole debug: {
+  userRole: 'student',
+  allowedRoles: [ 'student' ],
+  match: true,
+  userId: new ObjectId('6989ad1dd9c147ed07e210d7')
+}

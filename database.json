@@ -1,0 +1,885 @@
+{
+  "users": [
+    {
+      "_id": "1770183276587",
+      "username": "admin",
+      "password": "$2b$10$01l4k0njcTx28CvXuapeme3JaAkh9vA8YjvqVdg7aL.JrMmSyO8LW",
+      "name": "Administrator",
+      "email": "admin@school.com",
+      "role": "admin",
+      "createdAt": "2026-02-04T05:34:36.587Z"
+    },
+    {
+      "name": "Hemanta pradhan",
+      "email": "hemantapxyz@gmail.com",
+      "role": "student",
+      "username": "hemantapradhan_s810",
+      "password": "$2b$10$qZ8b8F6kujBH5nyBMBzBFe5Xd9N4oKkwANZH/maRFhgjPJ1yK4KDK",
+      "course": "MCA",
+      "year": "2023",
+      "fee": "100001",
+      "_id": "1770183706159",
+      "createdAt": "2026-02-04T05:41:46.159Z"
+    },
+    {
+      "name": "Gudu pradhan",
+      "email": "gudu@gmail.com",
+      "role": "teacher",
+      "username": "gudupradhan_t801",
+      "password": "$2b$10$WcordGL6suQu8SSA/nALP.8RhpRvHjB9pHl4zniX9FBV9O09gS7CG",
+      "stream": "CSE",
+      "_id": "1770183789608",
+      "createdAt": "2026-02-04T05:43:09.608Z"
+    },
+    {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "role": "student",
+      "username": "johndoe_s419",
+      "password": "$2b$10$l1C58OKl6azB0tkDSDfEQ.CY1nPDPC1RsBPAlCZRHD1NW0CtUMFyW",
+      "course": "Computer Science",
+      "year": "1",
+      "fee": "5000",
+      "_id": "1770183987281",
+      "createdAt": "2026-02-04T05:46:27.281Z"
+    },
+    {
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "role": "teacher",
+      "username": "janesmith_t437",
+      "password": "$2b$10$RBE2uFYfOWlsnUFMCeBQWuazEU6OkfM7WtKxyD1zyxN6592qMZICq",
+      "stream": "Mathematics",
+      "_id": "1770184020745",
+      "createdAt": "2026-02-04T05:47:00.745Z"
+    },
+    {
+      "name": "Susrita pradhan",
+      "email": "sus@gmail.com",
+      "role": "student",
+      "username": "susritapradhan_s940",
+      "password": "$2b$10$AANV4Rc2ayz1NpLu4iydP.Vgqacse4f1XgDLiwWaTyoY5vGoXg8Eq",
+      "course": "BSC",
+      "year": "2025",
+      "fee": "88888",
+      "_id": "1770184154051",
+      "createdAt": "2026-02-04T05:49:14.051Z"
+    },
+    {
+      "name": "Susrita pradhan",
+      "email": "sus@gmail.com",
+      "role": "student",
+      "username": "susritapradhan_s123",
+      "password": "$2b$10$SIzl6QIpLjYhUKMg5rxl9eff9yS6DfP/ttuas4GS.lwW0gsCO3fMa",
+      "course": "BSC",
+      "year": "2025",
+      "fee": "88888",
+      "_id": "1770184154127",
+      "createdAt": "2026-02-04T05:49:14.127Z"
+    },
+    {
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "role": "teacher",
+      "username": "abc_t533",
+      "password": "$2b$10$SQNJfmvmUrqV.F6XoMF3Jus6LPtUBD.vFyNgm.vCX3YacEuRHa5i.",
+      "stream": "physics",
+      "_id": "1770188176918",
+      "createdAt": "2026-02-04T06:56:16.918Z"
+    },
+    {
+      "name": "Mohan Majhi",
+      "email": "mohan@gmail.com",
+      "role": "student",
+      "username": "mohanmajhi_s353",
+      "password": "$2b$10$UVKmQXC8/xiy4S0nayXnX.R4xJj.FyAnpsI1XYX4UvyMaD1vAGwZS",
+      "course": "BSC",
+      "year": "2023",
+      "fee": "150000",
+      "_id": "1770189077519",
+      "createdAt": "2026-02-04T07:11:17.520Z"
+    },
+    {
+      "name": "erp",
+      "email": "erp@gmail.com",
+      "role": "student",
+      "username": "erp_s985",
+      "password": "$2b$10$mD5txjXkZxJIOLAu0OGAq.dyEkfLD0sFoVRELe71AmUZ53B.qw1Tm",
+      "course": "Bsc",
+      "year": "2026",
+      "fee": "7777",
+      "_id": "1770189388429",
+      "createdAt": "2026-02-04T07:16:28.429Z"
+    },
+    {
+      "name": "Gudu",
+      "email": "gudu@gmail.com",
+      "role": "student",
+      "username": "gudu_s701",
+      "password": "$2b$10$O/y2IsJgT8Y6.2gLdHNnLe9FI8mkUs59BVON.yyKOKIvvwYjrSyyG",
+      "course": "MCA",
+      "year": "2025",
+      "fee": "441",
+      "_id": "1770189676219",
+      "createdAt": "2026-02-04T07:21:16.219Z"
+    },
+    {
+      "name": "Rakesh majhi",
+      "email": "rakesh@gmail.com",
+      "role": "student",
+      "username": "rakeshmajhi_s538",
+      "password": "$2b$10$8KYI4Fz9BTwBW5wPklBLjOXbSTIuN6GlAA/VHwMqiVmWKQJHiCCem",
+      "course": "MCA",
+      "year": "2025",
+      "fee": "1000",
+      "_id": "1770195332743",
+      "createdAt": "2026-02-04T08:55:32.743Z"
+    },
+    {
+      "name": "Saaa",
+      "email": "saa@gmail.com",
+      "role": "student",
+      "username": "saaa_s913",
+      "password": "$2b$10$shLtSo8XFWcu1r/y.USopOlnfjYqfYobnhk/WNzC290NOj2zPFxE2",
+      "course": "BSC",
+      "year": "2024",
+      "fee": "77",
+      "_id": "1770195872161",
+      "createdAt": "2026-02-04T09:04:32.169Z"
+    },
+    {
+      "name": "Sarmista  Panda",
+      "email": "sarmista@gmail.com",
+      "role": "teacher",
+      "username": "sarmistapanda_t946",
+      "password": "$2b$10$43rxRCr.tfWtWOH3rFrH9uoUIc/KxF6wT79aHu6Y/kV8Qf5Uy3pQK",
+      "stream": "BSC",
+      "_id": "1770197291564",
+      "createdAt": "2026-02-04T09:28:11.564Z"
+    },
+    {
+      "_id": "test_student_id",
+      "name": "Test Student",
+      "email": "test@student.com",
+      "username": "test_student",
+      "password": "$2b$10$ALTdY0E2lqWdh.W3qLJMs.k9XapU/bM9jyUB9ETSqvrHxzOu/ONpW",
+      "role": "student",
+      "course": "MCA",
+      "year": "2024",
+      "fee": "5000",
+      "createdAt": "2026-02-04T11:25:55.792Z"
+    },
+    {
+      "name": "Debaprakash Pradhan",
+      "email": "chiku@gmail.com",
+      "role": "teacher",
+      "username": "debaprakashpradhan_t629",
+      "password": "$2b$10$YNoLKPoZL1HSSmPKw69aCOATjshrkbrk6tsMlfqCbcGVr6n9ZKRLi",
+      "stream": "Biology",
+      "_id": "1770205347900",
+      "createdAt": "2026-02-04T11:42:27.901Z"
+    },
+    {
+      "name": "Debaprakash Pradhan",
+      "email": "chiku@gmail.com",
+      "role": "teacher",
+      "username": "debaprakashpradhan_t445",
+      "password": "$2b$10$AsB5QyuTMufsmW1k2GECPOFuovdZES/hvgQk6SCY/dMS1SF3tmAoa",
+      "stream": "Biology",
+      "_id": "1770205348181",
+      "createdAt": "2026-02-04T11:42:28.181Z"
+    },
+    {
+      "name": "Test Verify",
+      "email": "verify_1770206340047@example.com",
+      "role": "student",
+      "username": "testverify_s487",
+      "password": "$2b$10$oaObapuBWKp0F.kOt9yz7utn.PicWm0KCo8lhaiiCDwl4HZmNmENG",
+      "course": "MCA",
+      "year": "2024",
+      "fee": "5000",
+      "_id": "1770206340240",
+      "createdAt": "2026-02-04T11:59:00.240Z"
+    },
+    {
+      "name": "Omm",
+      "email": "omm@gmail.com",
+      "role": "student",
+      "username": "omm_s232",
+      "password": "$2b$10$cHOHPvPrxvshiYiy2Tvq5e5g.rRPY.Lu9742zcsX7MtqaPQrzArJC",
+      "course": "BSC",
+      "year": "2023",
+      "fee": "100000",
+      "_id": "1770219164492",
+      "createdAt": "2026-02-04T15:32:44.493Z"
+    },
+    {
+      "name": "Jayanta Pradhan",
+      "email": "ja@gmail.com",
+      "role": "student",
+      "username": "jayantapradhan_s372",
+      "password": "$2b$10$eEPMdH7Q.JuOGXHaasRWPO8LAbi8VoQjvM1zydO9eLBy2jHM/K95.",
+      "course": "MCA",
+      "year": "2024",
+      "fee": "500000",
+      "_id": "1770269538549",
+      "createdAt": "2026-02-05T05:32:18.550Z"
+    },
+    {
+      "name": "Prof Dn Rao",
+      "email": "dn@gmail.com",
+      "role": "teacher",
+      "username": "profdnrao_t613",
+      "password": "$2b$10$UeKQCoq2IfJ4g6JvzeJT4uf4swxeevHD0DJpFAE6PTCbHLP83Sw7u",
+      "stream": "CSE",
+      "_id": "1770269661621",
+      "createdAt": "2026-02-05T05:34:21.621Z"
+    },
+    {
+      "name": "Dr jain",
+      "email": "jain@gmail.com",
+      "role": "teacher",
+      "username": "drjain_t441",
+      "password": "$2b$10$EtdB9yeUDcDf3gas0bigTOEhipEkffURDCXwIAPkrGMHfG7XjT/ky",
+      "stream": "CSE",
+      "_id": "1770284747953",
+      "createdAt": "2026-02-05T09:45:47.959Z"
+    }
+  ],
+  "academicYears": [
+    {
+      "_id": "17701832765891",
+      "yearName": "2023-2024",
+      "startDate": "2023-09-01T00:00:00.000Z",
+      "endDate": "2024-06-30T00:00:00.000Z",
+      "isActive": false,
+      "createdAt": "2026-02-04T05:34:36.589Z"
+    },
+    {
+      "_id": "17701832765892",
+      "yearName": "2024-2025",
+      "startDate": "2024-09-01T00:00:00.000Z",
+      "endDate": "2025-06-30T00:00:00.000Z",
+      "isActive": true,
+      "createdAt": "2026-02-04T05:34:36.589Z"
+    }
+  ],
+  "results": [
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188258650",
+      "createdAt": "2026-02-04T06:57:38.650Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188260153",
+      "createdAt": "2026-02-04T06:57:40.154Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188262982",
+      "createdAt": "2026-02-04T06:57:42.982Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188264128",
+      "createdAt": "2026-02-04T06:57:44.128Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188267545",
+      "createdAt": "2026-02-04T06:57:47.545Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188281560",
+      "createdAt": "2026-02-04T06:58:01.560Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188281562",
+      "createdAt": "2026-02-04T06:58:01.562Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188291145",
+      "createdAt": "2026-02-04T06:58:11.145Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "subject": "CSE",
+      "grade": "f",
+      "marks": 4,
+      "totalMarks": 222,
+      "remarks": "good",
+      "_id": "1770188291147",
+      "createdAt": "2026-02-04T06:58:11.147Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "subject": "BSC",
+      "grade": "f",
+      "marks": 77,
+      "totalMarks": 100,
+      "remarks": "ff",
+      "_id": "1770188424036",
+      "createdAt": "2026-02-04T07:00:24.036Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "subject": "BSC",
+      "grade": "f",
+      "marks": 77,
+      "totalMarks": 100,
+      "remarks": "ff",
+      "_id": "1770188427289",
+      "createdAt": "2026-02-04T07:00:27.289Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "rr",
+      "_id": "1770196122043",
+      "createdAt": "2026-02-04T09:08:42.043Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "rr",
+      "_id": "1770196126959",
+      "createdAt": "2026-02-04T09:08:46.959Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "rr",
+      "_id": "1770196131911",
+      "createdAt": "2026-02-04T09:08:51.911Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "Godo",
+      "_id": "1770196152158",
+      "createdAt": "2026-02-04T09:09:12.158Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "Godo",
+      "_id": "1770196153651",
+      "createdAt": "2026-02-04T09:09:13.651Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "Godo",
+      "_id": "1770196154785",
+      "createdAt": "2026-02-04T09:09:14.785Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "Godo",
+      "_id": "1770196155170",
+      "createdAt": "2026-02-04T09:09:15.170Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "Godo",
+      "_id": "1770196155328",
+      "createdAt": "2026-02-04T09:09:15.328Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "Godo",
+      "_id": "1770196155584",
+      "createdAt": "2026-02-04T09:09:15.584Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "",
+      "_id": "1770196160347",
+      "createdAt": "2026-02-04T09:09:20.347Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "",
+      "_id": "1770196162097",
+      "createdAt": "2026-02-04T09:09:22.097Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "",
+      "_id": "1770196167360",
+      "createdAt": "2026-02-04T09:09:27.360Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "",
+      "_id": "1770196168429",
+      "createdAt": "2026-02-04T09:09:28.429Z"
+    },
+    {
+      "student": "1770195872161",
+      "academicYear": "17701832765891",
+      "subject": "DSA",
+      "grade": "ff",
+      "marks": 41,
+      "totalMarks": 100,
+      "remarks": "",
+      "_id": "1770196169407",
+      "createdAt": "2026-02-04T09:09:29.407Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "subject": "Chemistry",
+      "grade": "A",
+      "marks": 99,
+      "totalMarks": 100,
+      "remarks": "Excellent",
+      "_id": "1770198480494",
+      "createdAt": "2026-02-04T09:48:00.495Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "subject": "Science",
+      "grade": "A+",
+      "marks": 78,
+      "totalMarks": 100,
+      "remarks": "",
+      "_id": "1770200491505",
+      "createdAt": "2026-02-04T10:21:31.506Z"
+    },
+    {
+      "student": "test_student_id",
+      "academicYear": "17701832765892",
+      "subject": "Mathematics",
+      "grade": "A",
+      "marks": 95,
+      "totalMarks": 100,
+      "remarks": "Excellent work!",
+      "_id": "seed_result_1",
+      "createdAt": "2026-02-04T11:32:19.087Z"
+    },
+    {
+      "student": "1770219164492",
+      "teacher": "1770197291564",
+      "academicYear": "17701832765891",
+      "subject": "physics",
+      "grade": "A+",
+      "marks": 45,
+      "totalMarks": 100,
+      "remarks": "Good",
+      "_id": "1770220234966",
+      "createdAt": "2026-02-04T15:50:34.967Z"
+    },
+    {
+      "student": "1770219164492",
+      "teacher": "1770197291564",
+      "academicYear": "17701832765891",
+      "subject": "Chemistry",
+      "grade": "A",
+      "marks": 85,
+      "totalMarks": 100,
+      "remarks": "good",
+      "_id": "1770221579117",
+      "createdAt": "2026-02-04T16:12:59.117Z"
+    }
+  ],
+  "attendance": [
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "present",
+      "remarks": "00",
+      "_id": "1770188347037",
+      "createdAt": "2026-02-04T06:59:07.037Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "present",
+      "remarks": "00",
+      "_id": "1770188347040",
+      "createdAt": "2026-02-04T06:59:07.040Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "present",
+      "remarks": "l",
+      "_id": "1770188449053",
+      "createdAt": "2026-02-04T07:00:49.053Z"
+    },
+    {
+      "student": "1770189077519",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "present",
+      "remarks": "g",
+      "_id": "1770189175463",
+      "createdAt": "2026-02-04T07:12:55.464Z"
+    },
+    {
+      "student": "1770189388429",
+      "academicYear": "17701832765892",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "present",
+      "remarks": "i",
+      "_id": "1770189537165",
+      "createdAt": "2026-02-04T07:18:57.165Z"
+    },
+    {
+      "student": "1770189676219",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "late",
+      "remarks": "God",
+      "_id": "1770189767454",
+      "createdAt": "2026-02-04T07:22:47.455Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "date": "2026-02-05T00:00:00.000Z",
+      "status": "late",
+      "remarks": "i",
+      "_id": "1770195621500",
+      "createdAt": "2026-02-04T09:00:21.500Z"
+    },
+    {
+      "student": "1770184154051",
+      "academicYear": "17701832765891",
+      "date": "2026-02-06T00:00:00.000Z",
+      "status": "present",
+      "remarks": "ii",
+      "subject": "DSA",
+      "_id": "1770196291142",
+      "createdAt": "2026-02-04T09:11:31.142Z"
+    },
+    {
+      "student": "1770183706159",
+      "academicYear": "17701832765891",
+      "date": "2026-02-05T00:00:00.000Z",
+      "status": "absent",
+      "remarks": "ooo",
+      "subject": "Chemistry",
+      "_id": "1770200518502",
+      "createdAt": "2026-02-04T10:21:58.502Z"
+    },
+    {
+      "student": "1770184154051",
+      "teacher": "1770197291564",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "present",
+      "remarks": "Good",
+      "subject": "Physics",
+      "_id": "1770204006350",
+      "createdAt": "2026-02-04T11:20:06.350Z"
+    },
+    {
+      "student": "test_student_id",
+      "academicYear": "17701832765892",
+      "date": "2026-02-04T11:32:19.087Z",
+      "status": "present",
+      "remarks": "On time",
+      "subject": "Mathematics",
+      "_id": "seed_attendance_1",
+      "createdAt": "2026-02-04T11:32:19.087Z"
+    },
+    {
+      "student": "1770184154051",
+      "teacher": "1770197291564",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "absent",
+      "remarks": "dii",
+      "subject": "Physics",
+      "_id": "1770219792471",
+      "createdAt": "2026-02-04T15:43:12.472Z"
+    },
+    {
+      "student": "1770219164492",
+      "teacher": "1770197291564",
+      "academicYear": "17701832765891",
+      "date": "2026-02-04T00:00:00.000Z",
+      "status": "present",
+      "remarks": "oo",
+      "subject": "physics",
+      "_id": "1770219965705",
+      "createdAt": "2026-02-04T15:46:05.706Z"
+    },
+    {
+      "student": "1770219164492",
+      "teacher": "1770269661621",
+      "academicYear": "17701832765891",
+      "date": "2026-02-05T00:00:00.000Z",
+      "status": "present",
+      "remarks": "ok",
+      "subject": "DSA",
+      "_id": "1770269983939",
+      "createdAt": "2026-02-05T05:39:43.939Z"
+    }
+  ],
+  "timetable": [
+    {
+      "_id": "1770195198292",
+      "branch": "MCA",
+      "semester": "4",
+      "day": "Friday",
+      "timeSlot": "09:00 - 10:00",
+      "subject": "DSA",
+      "teacherId": "1770183789608",
+      "teacherName": "Gudu pradhan",
+      "createdAt": "2026-02-04T08:53:18.293Z"
+    },
+    {
+      "_id": "1770196214235",
+      "branch": "MCA",
+      "semester": "1",
+      "day": "Monday",
+      "timeSlot": "09:00 - 10:00",
+      "subject": "CSS",
+      "teacherId": "1770183789608",
+      "teacherName": "Gudu pradhan",
+      "createdAt": "2026-02-04T09:10:14.235Z"
+    },
+    {
+      "_id": "1770197199560",
+      "branch": "MCA",
+      "semester": "1",
+      "day": "Monday",
+      "timeSlot": "09:00 - 10:00",
+      "subject": "CSS",
+      "teacherId": "1770183789608",
+      "teacherName": "Gudu pradhan",
+      "createdAt": "2026-02-04T09:26:39.560Z"
+    },
+    {
+      "_id": "1770197364515",
+      "branch": "BSC",
+      "semester": "1",
+      "day": "Monday",
+      "timeSlot": "09:00 - 10:00",
+      "subject": "Physics",
+      "teacherId": "1770197291564",
+      "teacherName": "Sarmista  Panda",
+      "createdAt": "2026-02-04T09:29:24.515Z"
+    },
+    {
+      "_id": "1770198627039",
+      "branch": "BSC",
+      "semester": "1",
+      "day": "Tuesday",
+      "timeSlot": "10:00 - 11:00",
+      "subject": "Chemistry",
+      "teacherId": "1770183789608",
+      "teacherName": "Gudu pradhan",
+      "createdAt": "2026-02-04T09:50:27.040Z"
+    },
+    {
+      "_id": "1770220548181",
+      "branch": "BSC",
+      "semester": "1",
+      "day": "Wednesday",
+      "timeSlot": "10:00 - 11:00",
+      "subject": "Chemistry",
+      "teacherId": "1770197291564",
+      "teacherName": "Sarmista  Panda",
+      "createdAt": "2026-02-04T15:55:48.181Z"
+    },
+    {
+      "_id": "1770268329751",
+      "branch": "BSC",
+      "semester": "1",
+      "day": "Thursday",
+      "timeSlot": "01:00 - 02:00",
+      "subject": "DSA",
+      "teacherId": "1770197291564",
+      "teacherName": "Sarmista  Panda",
+      "createdAt": "2026-02-05T05:12:09.752Z"
+    }
+  ],
+  "notices": [
+    {
+      "_id": "1770269893270",
+      "title": "Apil 1st Holiday",
+      "content": "Holiday",
+      "targetAudience": "all",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-05T05:38:13.271Z"
+    },
+    {
+      "_id": "1770222678371",
+      "title": "Holi",
+      "content": "Holiday",
+      "targetAudience": "all",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-04T16:31:18.371Z"
+    },
+    {
+      "_id": "1770222038431",
+      "title": "Sibaratri",
+      "content": "Holiday",
+      "targetAudience": "all",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-04T16:20:38.431Z"
+    },
+    {
+      "_id": "1770221940483",
+      "title": "Sports",
+      "content": "sports",
+      "targetAudience": "teacher",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-04T16:19:00.484Z"
+    },
+    {
+      "_id": "1770221523180",
+      "title": "Final exam schedule",
+      "content": "Please come according time ",
+      "targetAudience": "teacher",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-04T16:12:03.180Z"
+    },
+    {
+      "_id": "1770205999811",
+      "title": "Holiday",
+      "content": "Monday",
+      "targetAudience": "student",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-04T11:53:19.811Z"
+    },
+    {
+      "_id": "1770203875711",
+      "title": "Sports",
+      "content": "Abc",
+      "targetAudience": "student",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-04T11:17:55.711Z"
+    },
+    {
+      "_id": "1770203614146",
+      "title": "School Reopening",
+      "content": "The school will reopen on Monday.",
+      "targetAudience": "all",
+      "createdBy": "1770183276587",
+      "createdAt": "2026-02-04T11:13:34.147Z"
+    }
+  ]
+}
