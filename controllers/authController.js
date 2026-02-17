@@ -12,11 +12,16 @@ const login = async (req, res) => {
     if (!isMatch) {
       return res.status(400).json({ message: 'Invalid credentials' });
     }
-    const token = jwt.sign({ id: user._id, role: user.role }, process.env.JWT_SECRET, { expiresIn: '24h' });
+    const secret = process.env.JWT_SECRET;
+    if (!secret) {
+      console.error('JWT_SECRET is not defined in environment variables');
+      return res.status(500).json({ message: 'Internal server configuration error' });
+    }
+    const token = jwt.sign({ id: user._id, role: user.role }, secret, { expiresIn: '24h' });
     res.json({ token, user: { id: user._id, name: user.name, email: user.email, role: user.role, username: user.username, profilePicture: user.profilePicture } });
   } catch (error) {
-    console.error('Login error:', error);
-    res.status(500).json({ message: 'Server error' });
+    console.error('Login error:', error.message, error.stack);
+    res.status(500).json({ message: 'Server error', error: error.message });
   }
 };
 
@@ -29,8 +34,8 @@ const getProfile = async (req, res) => {
       res.status(404).json({ message: 'User not found' });
     }
   } catch (error) {
-    console.error('getProfile error:', error);
-    res.status(500).json({ message: 'Server error' });
+    console.error('getProfile error:', error.message);
+    res.status(500).json({ message: 'Server error', error: error.message });
   }
 };
 

@@ -26,6 +26,24 @@ app.use("/api/teacher", teacherRoutes);
 app.use("/api/student", studentRoutes);
 app.use("/api/timetable", timetableRoutes);
 
+// app.get("/health", async (req, res) => {
+//   try {
+//     const mongoose = require('mongoose');
+//     const dbStatus = mongoose.connection.readyState === 1 ? 'connected' : 'disconnected';
+//     res.json({
+//       status: 'ok',
+//       database: dbStatus,
+//       env: {
+//         hasMongoUri: !!process.env.MONGO_URI,
+//         hasJwtSecret: !!process.env.JWT_SECRET,
+//         port: process.env.PORT
+//       }
+//     });
+//   } catch (error) {
+//     res.status(500).json({ status: 'error', message: error.message });
+//   }
+// });
+
 // Start Server
 const PORT = process.env.PORT || 5000;
 
